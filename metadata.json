@@ -1,0 +1,6 @@
+{
+  "name": "错题举一反三打印机",
+  "description": "全科错题拍照识别、知识点智能举一反三变式题生成、易错点深度解析与PDF排版打印工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
